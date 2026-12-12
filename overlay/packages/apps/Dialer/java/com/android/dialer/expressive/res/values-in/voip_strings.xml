@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Lunaris-AOSP
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="voip_access_granted">Diizinkan. Telepon bisa membaca notifikasi panggilan dari aplikasi yang didukung.</string>
+    <string name="voip_access_needed">Izinkan akses notifikasi untuk menampilkan panggilan aplikasi di Telepon</string>
+    <string name="voip_action_failed">Kontrol panggilan ini sudah tidak tersedia. Buka aplikasi panggilan.</string>
+    <string name="voip_answer">Jawab</string>
+    <string name="voip_app_call">Panggilan aplikasi</string>
+    <string name="voip_auto_recording_permissions_needed">Izinkan mikrofon dan notifikasi untuk merekam panggilan aplikasi otomatis</string>
+    <string name="voip_auto_recording_summary">Mulai merekam panggilan aplikasi yang didukung saat audio panggilan aktif. Menghentikan rekaman membuatnya tetap mati sampai panggilan berikutnya.</string>
+    <string name="voip_auto_recording_title">Rekam panggilan VoIP otomatis</string>
+    <string name="voip_auto_recording_unavailable">ROM ini belum memberikan izin yang diperlukan untuk memulai perekaman VoIP di latar belakang</string>
+    <string name="voip_call_app">Panggilan %1$s · Ketuk untuk membuka Telepon</string>
+    <string name="voip_call_ended">Panggilan berakhir</string>
+    <string name="voip_calls_summary">Tampilkan panggilan dan kontrol dari WhatsApp, Google Meet, dan Telegram di Telepon, termasuk panggilan aplikasi di Terbaru saat aktif</string>
+    <string name="voip_calls_title">Panggilan VoIP universal</string>
+    <string name="voip_cannot_record">Perekaman tidak tersedia. Jawab panggilan aplikasi lebih dulu, aktifkan perekaman VoIP, lalu izinkan mikrofon dan notifikasi. Hanya satu panggilan yang bisa direkam dalam satu waktu.</string>
+    <string name="voip_choose_contact">Pilih nomor telepon %1$s untuk membuka kontaknya di %2$s</string>
+    <string name="voip_clone_app">%1$s (aplikasi klonan)</string>
+    <string name="voip_compatibility_summary">Kontrol yang tersedia bergantung pada notifikasi panggilan aplikasi. Buka aplikasi untuk kontrol video, mikrofon, dan rute audio. Perekaman kedua suara bergantung pada dukungan aplikasi.</string>
+    <string name="voip_compatibility_title">Kompatibilitas aplikasi</string>
+    <string name="voip_contact_failed">Gagal membuka kontak ini. Pastikan aplikasi panggilan terpasang dan kontak punya nomor valid.</string>
+    <string name="voip_decline">Tolak</string>
+    <string name="voip_full_screen">Pemberitahuan panggilan layar penuh</string>
+    <string name="voip_full_screen_summary">Izinkan Telepon menampilkan layar penelepon saat perangkat terkunci</string>
+    <string name="voip_hang_up">Akhiri panggilan</string>
+    <string name="voip_incoming">Panggilan aplikasi masuk</string>
+    <string name="voip_incoming_app">Panggilan %1$s masuk</string>
+    <string name="voip_no_recordings">Belum ada rekaman VoIP</string>
+    <string name="voip_no_remote_audio">Tidak ada audio yang diterima dari aplikasi panggilan. Rekaman tidak disimpan.</string>
+    <string name="voip_notification_access">Akses notifikasi</string>
+    <string name="voip_notifications">Notifikasi panggilan</string>
+    <string name="voip_notifications_needed">Izinkan notifikasi Telepon untuk menampilkan panggilan aplikasi dan kontrol perekaman</string>
+    <string name="voip_notifications_summary">Kelola notifikasi Telepon dan pemberitahuan panggilan masuk</string>
+    <string name="voip_open_app">Buka %1$s</string>
+    <string name="voip_open_contact">Buka %1$s di %2$s</string>
+    <string name="voip_play">Putar rekaman</string>
+    <string name="voip_playback_failed">Gagal memuat atau memutar rekaman ini</string>
+    <string name="voip_recording_app">Merekam panggilan %1$s</string>
+    <string name="voip_recording_duration">Rekaman · %1$s</string>
+    <string name="voip_recording_failed">Rekaman gagal disimpan. Pengambilan audio mungkin tidak tersedia di perangkat ini, akses mikrofon mungkin diblokir, atau penyimpanan penuh.</string>
+    <string name="voip_recording_in_progress">Pengambilan mikrofon dan audio aplikasi aktif</string>
+    <string name="voip_recording_preparing">Menyiapkan perekaman…</string>
+    <string name="voip_recording_saved">Rekaman VoIP tersimpan</string>
+    <string name="voip_recording_saving">Menyimpan rekaman…</string>
+    <string name="voip_recording_summary">Rekam audio aplikasi dan mikrofon perangkat secara manual atau otomatis. Membisukan aplikasi panggilan mungkin tidak membisukan rekaman.</string>
+    <string name="voip_recording_title">Perekaman panggilan VoIP</string>
+    <string name="voip_recording_unavailable">ROM ini belum memberikan izin audio yang diperlukan untuk perekaman VoIP</string>
+    <string name="voip_recordings_summary">Disimpan di Recordings/VoIP calls</string>
+    <string name="voip_recordings_title">Rekaman VoIP</string>
+    <string name="voip_start_recording">Rekam panggilan</string>
+    <string name="voip_stop_playback">Hentikan pemutaran</string>
+    <string name="voip_stop_recording">Hentikan perekaman</string>
+    <string name="voip_waiting_audio">Menunggu audio dari aplikasi panggilan…</string>
+</resources>

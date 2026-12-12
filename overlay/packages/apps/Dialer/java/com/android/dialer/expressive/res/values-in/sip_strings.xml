@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Lunaris-AOSP
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="sip_account_enabled">Aktifkan %1$s</string>
+    <string name="sip_add_account">Tambah akun SIP</string>
+    <string name="sip_android_accounts">Akun panggilan Android</string>
+    <string name="sip_android_accounts_summary">Izinkan akun SIP-mu melakukan dan menerima panggilan</string>
+    <string name="sip_background_service_description">Menjaga akun SIP yang diaktifkan tetap terdaftar untuk panggilan masuk.</string>
+    <string name="sip_call">Panggilan SIP</string>
+    <string name="sip_call_account">Akun panggilan</string>
+    <string name="sip_call_failed">Gagal menyambung panggilan SIP. Periksa akun dan jaringanmu.</string>
+    <string name="sip_call_setup_required">Tambah dan aktifkan akun SIP untuk melakukan panggilan ini.</string>
+    <string name="sip_call_target">Alamat atau nomor SIP</string>
+    <string name="sip_default">Akun SIP bawaan</string>
+    <string name="sip_dialpad_action">SIP</string>
+    <string name="sip_disabled">Nonaktif</string>
+    <string name="sip_edit_account">Edit akun SIP</string>
+    <string name="sip_emergency_use_phone">Gunakan tombol panggilan biasa untuk panggilan darurat.</string>
+    <string name="sip_empty">Tambahkan detail akun dari penyedia SIP-mu untuk mulai menelepon.</string>
+    <string name="sip_host">Server SIP</string>
+    <string name="sip_label">Nama akun (opsional)</string>
+    <string name="sip_listening">Menunggu panggilan SIP masuk</string>
+    <string name="sip_microphone_needed">Izinkan akses mikrofon untuk panggilan SIP.</string>
+    <string name="sip_password">Kata sandi</string>
+    <string name="sip_port">Port</string>
+    <string name="sip_proxy">Proksi keluar (opsional)</string>
+    <string name="sip_ready">Siap untuk panggilan keluar</string>
+    <string name="sip_receive_calls">Terima panggilan SIP</string>
+    <string name="sip_receive_calls_summary">Biarkan akun yang aktif tetap terdaftar di latar belakang</string>
+    <string name="sip_registered">Terdaftar</string>
+    <string name="sip_registering">Mendaftar…</string>
+    <string name="sip_registration_failed">Pendaftaran gagal</string>
+    <string name="sip_registration_stopped">Pendaftaran latar belakang dihentikan</string>
+    <string name="sip_remove_account">Hapus akun SIP?</string>
+    <string name="sip_remove_account_detail">%1$s akan dihapus dari telepon ini.</string>
+    <string name="sip_set_default">Gunakan sebagai bawaan panggilan SIP</string>
+    <string name="sip_settings_failed">Gagal memperbarui akun SIP</string>
+    <string name="sip_settings_summary">Atur panggilan internet dengan penyedia SIP atau sistem telepon kantor</string>
+    <string name="sip_telecom_disabled">Aktifkan di akun panggilan Android</string>
+    <string name="sip_title">Akun SIP</string>
+    <string name="sip_transport">Transport</string>
+    <string name="sip_username">Nama pengguna</string>
+</resources>

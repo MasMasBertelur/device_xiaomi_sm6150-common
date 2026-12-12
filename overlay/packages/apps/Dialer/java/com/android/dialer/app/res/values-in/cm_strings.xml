@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Lunaris-AOSP
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_fullscreen">Layar penuh</string>
+    <string name="caller_screen_style_hyperos">Gaya HyperOS</string>
+    <string name="caller_screen_style_title">Gaya layar penelepon</string>
+    <string name="default_dialer_action">Jadikan bawaan</string>
+    <string name="default_dialer_text">Kamu harus menetapkan Telepon sebagai aplikasi telepon bawaan untuk menggunakannya.</string>
+    <string name="incall_dnd_dialog_message">Untuk mengaktifkan Jangan Ganggu, aplikasi Telepon perlu diberi izin mengontrol status Jangan Ganggu.
+Silakan izinkan.</string>
+    <string name="rounded_call_screen_controls_summary">Gunakan kontrol dan papan angka membundar dengan gaya layar penelepon apa pun.</string>
+    <string name="rounded_call_screen_controls_title">Tampilan kontrol panggilan</string>
+</resources>
