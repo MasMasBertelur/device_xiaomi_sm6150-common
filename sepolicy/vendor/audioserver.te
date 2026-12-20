@@ -1,0 +1,3 @@
+# MiSound audio effect
+# libmisoundfx reads the vendor audio props, writes stay with init
+get_prop(audioserver, vendor_audio_prop)
